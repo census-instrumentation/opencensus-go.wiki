@@ -5,5 +5,5 @@ This section explains the mapping between OpenCensus views and Prometheus metric
 |Prometheus Metric|OpenCensus Primitive|Ready in OpenCensus
 ---|---|---
 Counter|[CountAggregation](https://godoc.org/go.opencensus.io/stats#CountAggregation)|Yes
-Gauge|SumAggregation|No
+Gauge|[SumAggregation](https://godoc.org/go.opencensus.io/stats#SumAggregation)|Yes
 Histogram|[DistributionAggregation](https://godoc.org/go.opencensus.io/stats#DistributionAggregation)|Yes
