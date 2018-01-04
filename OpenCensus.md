@@ -21,7 +21,15 @@ trace.RegisterExporter(exporter)
 
 ## Stats
 
-TODO
+OpenCensus automatically collects stats about the gRPC clients. In order to collect the recorded stats from the instrumented packages, you need to subscribe to the stats views provided from the gRPC integrations for the gRPC clients.
+
+For example, subscribe to collect client request count:
+
+```
+if err := grpcstats.RPCClientRequestCountView.Subscribe(); err != nil {
+	log.Fatal(err)
+}
+```
 
 [opencensus]: http://opencensus.io
 [st]: https://cloud.google.com/trace/
