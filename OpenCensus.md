@@ -10,7 +10,10 @@ In order to upload the collected traces, users need to register a trace exporter
 For example, in order to upload traces to the Stackdriver Trace, register a trace exporter in your main program:
 
 ```
-import "go.opencensus.io/exporter/trace/stackdriver"
+import (
+	"go.opencensus.io/exporter/trace/stackdriver"
+	"go.opencensus.io/trace"
+)
 
 exporter, err := stackdriver.NewExporter(stackdriver.Options{ProjectID: "google-cloud-project-id"})
 if err != nil {
@@ -29,6 +32,23 @@ For example, subscribe to collect client request count:
 if err := grpcstats.RPCClientRequestCountView.Subscribe(); err != nil {
 	log.Fatal(err)
 }
+```
+
+Then, you can use the exporter of your choice to upload the collected stats to a metric collection backend.
+
+In order to upload data to Stackdriver Monitoring, register the Stackdriver Monitoring exporter in your main program:
+
+```
+import (
+	"go.opencensus.io/exporter/stats/stackdriver"
+	"go.opencensus.io/stats"
+)
+
+exporter, err := stackdriver.NewExporter(stackdriver.Options{ProjectID: "google-cloud-project-id"})
+if err != nil {
+	log.Fatal(err)
+}
+stats.RegisterExporter(exporter)
 ```
 
 [opencensus]: http://opencensus.io
