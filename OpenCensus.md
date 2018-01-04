@@ -7,7 +7,7 @@ Google Cloud client libraries provide stats and traces with the use of [OpenCens
 
 In order to upload the collected traces, users need to register a trace exporter. OpenCensus provides support for various tracing backends including [Stackdriver Trace][st]. See the trace [exporters](https://godoc.org/go.opencensus.io/exporter/trace) listing to an exporter for the backend of your choice.
 
-For example, 
+For example, in order to upload traces to the Stackdriver Trace, register a trace exporter in your main program:
 
 ```
 import "go.opencensus.io/exporter/trace/stackdriver"
@@ -18,6 +18,10 @@ if err != nil {
 }
 trace.RegisterExporter(exporter)
 ```
+
+## Stats
+
+TODO
 
 [opencensus]: http://opencensus.io
 [st]: https://cloud.google.com/trace/
