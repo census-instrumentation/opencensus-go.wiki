@@ -34,7 +34,7 @@ if err := grpcstats.RPCClientRequestCountView.Subscribe(); err != nil {
 }
 ```
 
-Then, you can use the exporter of your choice to upload the collected stats to a metric collection backend.
+Then, you can use the [exporter of your choice](https://godoc.org/go.opencensus.io/exporter/stats) to upload the collected stats to a metric collection backend.
 
 In order to upload data to Stackdriver Monitoring, register the Stackdriver Monitoring exporter in your main program:
 
