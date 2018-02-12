@@ -1,4 +1,4 @@
-Non-exhaustive list of current users of OpenCensus Go:
+A list of current users of OpenCensus Go, please add your name if you are using OpenCensus Go.
 
-* https://code.googlesource.com/gocloud (a.k.a. https://github.com/GoogleCloudPlatform/google-cloud-go)
-* https://github.com/google/google-api-go-client
+* https://github.com/GoogleCloudPlatform/google-cloud-go[Google Cloud Libraries]
+* https://github.com/google/google-api-go-client[Google Client Libraries]
