@@ -1,6 +1,6 @@
 # gRPC Benchmarks
 
-Checkout the opencensus-benchmarks branch.
+Checkout the opencensus-benchmarks branch of https://github.com/rakyll/grpc-go.
 
 ```
 $ go run benchmark/benchmain/main.go -benchtime=10s -workloads=all \
