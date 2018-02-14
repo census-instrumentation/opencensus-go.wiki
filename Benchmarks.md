@@ -8,7 +8,7 @@ Checkout the opencensus-benchmarks branch of https://github.com/rakyll/grpc-go.
 $ go run benchmark/benchmain/main.go -benchtime=10s -workloads=all \
   -compression=on -maxConcurrentCalls=1 -trace=off \
   -reqSizeBytes=1,1048576 -respSizeBytes=1,1048576 -networkMode=Local \
-  -opencensus=true -resultFile=result
+  -opencensus=true -resultFile=enabled
 
 
 Unary-traceMode_false-latency_0s-kbps_0-MTU_0-maxConcurrentCalls_1-reqSize_1B-respSize_1B-Compressor_true:
@@ -146,4 +146,13 @@ Count: 674  Min:  13.7  Max:  20.5  Avg: 14.84
 [      13.948177,       14.923870)  444   65.9%   69.0%  #######
 [      14.923870,       20.526155)  208   30.9%   99.9%  ###
 [      20.526155,             inf)    1    0.1%  100.0%
+```
+
+## OpenCensus disabled
+
+```
+$ go run benchmark/benchmain/main.go -benchtime=10s -workloads=all \
+  -compression=on -maxConcurrentCalls=1 -trace=off \
+  -reqSizeBytes=1,1048576 -respSizeBytes=1,1048576 -networkMode=Local \
+  -opencensus=false -resultFile=disabled
 ```
