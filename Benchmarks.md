@@ -1,5 +1,7 @@
 # gRPC Benchmarks
 
+Checkout the opencensus-benchmarks branch.
+
 ```
 $ go run benchmark/benchmain/main.go -benchtime=10s -workloads=all \
   -compression=on -maxConcurrentCalls=1 -trace=off \
