@@ -1,5 +1,3 @@
-# gRPC Benchmarks
-
 Checkout https://github.com/rakyll/grpc-go/tree/opencensus-benchmarks.
 
 ## OpenCensus enabled
