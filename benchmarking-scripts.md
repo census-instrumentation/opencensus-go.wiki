@@ -5,10 +5,10 @@ beginPwd=$PWD
 grpcBenchmarksRepo="github.com/rakyll/grpc-go"
 
 # 1. go get "github.com/rakyll/grpc-go"
-go get -d $grpcBenchmarksRepo/...
+go get $grpcBenchmarksRepo/...
 
-# 2. cd $GOPATH/src/$grpcBenchmarksRepo && git checkout "opencensus-benchmarks"
-cd $GOPATH/src/$grpcBenchmarksRepo
+# 2. cd $(go env GOPATH)/src/$grpcBenchmarksRepo && git checkout "opencensus-benchmarks"
+cd $(go env GOPATH)/src/$grpcBenchmarksRepo
 originalBranch=$(git rev-parse --abbrev-ref HEAD)
 git checkout "opencensus-benchmarks"
 benchmarksOutFile=$beginPwd/grpc-opencensus-benchmarks.txt
@@ -21,5 +21,5 @@ go run benchmark/benchmain/main.go -benchtime=10s -workloads=all \
 # 3. Now switch back the branches
 git checkout $originalBranch
 cd $beginPwd
-echo "Wrote benchmarks to: $benchmarksFile"
+echo "Wrote benchmarks to: $benchmarksOutFile"
 ```
