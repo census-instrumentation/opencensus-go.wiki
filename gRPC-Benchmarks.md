@@ -1,5 +1,13 @@
 Checkout https://github.com/rakyll/grpc-go/tree/opencensus-benchmarks.
 
+```
+$ go get google.golang.org/grpc
+$ cd $(go env GOPATH)/src/google.golang.org/grpc
+$ git add remote rakyll github.com/rakyll/grpc-go
+$ git checkout -b opencensus-benchmarks rakyll/opencensus-benchmarks
+```
+
+
 ## OpenCensus enabled
 
 For example, client stats enabled:
