@@ -11,4 +11,4 @@ We recommend hosting exporters as Open Source under the Apache License in your o
 The deprecation policy in the README applies to the exporter API as well. We expect to make breaking changes to the exporter API so make sure you follow [releases](https://github.com/census-instrumentation/opencensus-go/releases) in this repo and ask your users to pin to a particular OpenCensus version that's compatible with your exporter.
 
 ## Visibility
-We are happy to link to exporters from the README as long as they are high quality, well maintained, and preferably Open Source.
+Once you've built your exporter, let us know by opening a PR or issue and we will add it to the list of exporters featured on the README.
